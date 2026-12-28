@@ -1,0 +1,848 @@
+{
+  "events": [
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "data": {
+          "name": "Quiet Orbit Prints",
+          "room": "Product design room"
+        },
+        "event_id": "orbit-print.register",
+        "store_id": "orbit-print",
+        "type": "store.register"
+      },
+      "outcome": "applied",
+      "seq": 1
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "data": {
+          "kind": "product",
+          "title": "A LITTLE SPACE",
+          "workflow_id": "orbit-01"
+        },
+        "event_id": "workflow-650eed452580260ea007b92f7388f7d08381598ce581b5ab5ecc12d490f2d183",
+        "store_id": "orbit-print",
+        "type": "workflow.queue"
+      },
+      "outcome": "applied",
+      "seq": 2
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-4b194dae983f21a4c5f3e9461b2f6fa912251b71ab87bb261ffdbca1a595ff92",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:research",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 3
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "researcher",
+          "role": "researcher"
+        },
+        "event_id": "workflow-42ded9d11c1ea43745c338dd85e1eb171f33dab41dbf2e40bc7ebfb7af7bbcd6",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:research",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 4
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-2b4eaf1185f5b1044b355be11ab69a938e95d7a5f8f023f89f508846ca19093a",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:research",
+        "type": "task.accept"
+      },
+      "outcome": "applied",
+      "seq": 5
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-4419de5dffa79643fa8e053f1e653df553cbf7f42a6f5715c25d37db77e5532f",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:brief",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 6
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "designer",
+          "role": "designer"
+        },
+        "event_id": "workflow-7fd0dc4ffcb7919e4d4bfa88466ffa21056214c2c22c7309f50564ce15cdf1c9",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:brief",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 7
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-7b0687a4dea3a768217d405476bab6ddbe0b76d1ab8ae2ae0f9143440bc6f88a",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:brief",
+        "type": "task.accept"
+      },
+      "outcome": "applied",
+      "seq": 8
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-cb274acb6ec2e5bee4354ff6e1bee821faf60754c17e1b459b6cbd7f4351de65",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:produce",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 9
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "producer",
+          "role": "producer"
+        },
+        "event_id": "workflow-0237c27225c5cca60471a28bf851ee78aec189d12c9e04cc7074a87c7334a4b4",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:produce",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 10
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-437573997054d4a1c908c0c4a7e472e91d765b08765250b6b825b03cae2b5578",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:produce",
+        "type": "task.accept"
+      },
+      "outcome": "applied",
+      "seq": 11
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-7277f70bbabc709b038575d78a573a9e5687fa123585e7a301fc66aa9c81639c",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:review",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 12
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-e1aeb31f4c82093600abf509176e57fe4c011d84c439a942d2b3aa358038236b",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:review",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 13
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-a7690db4cfd8c780c5aa322682f03073a96b9a6da88cc653cb4ea93c3e3114b1",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:review",
+        "type": "task.accept"
+      },
+      "outcome": "applied",
+      "seq": 14
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "Fictional operator",
+          "role": "human"
+        },
+        "data": {
+          "note": "SIMULATED DEMO decision: approved for local draft only."
+        },
+        "event_id": "workflow-b1b4103c6a8a132a1653e97cc68f66e2d0950774421af6024ed18786f069a7d8",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:publish",
+        "type": "approval.grant"
+      },
+      "outcome": "applied",
+      "seq": 15
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-47627dbd4598dfaf4804aa348bc2a2d66b4bd1c2d224a87b034ddd16d05c04b9",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:publish",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 16
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "publisher",
+          "role": "publisher"
+        },
+        "event_id": "workflow-54cd332806d4704ff6be84fe0f0db85e4669ee940e7a430bc6a252044307c9b6",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:publish",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 17
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-ee533c6cde43a9eb395021e798633ede06d5bde12beed3732a6908e3e5675772",
+        "store_id": "orbit-print",
+        "task_id": "orbit-01:publish",
+        "type": "task.accept"
+      },
+      "outcome": "applied",
+      "seq": 18
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "data": {
+          "listing_task_id": "orbit-01:publish"
+        },
+        "event_id": "order-e8e77ef0c01871dfc9fb1fc52d3710cf9cece21e928a1df9d0f15ff4010502d5",
+        "order_id": "sample-order-001",
+        "store_id": "orbit-print",
+        "type": "order.place"
+      },
+      "outcome": "applied",
+      "seq": 19
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "fulfillment",
+          "role": "fulfillment"
+        },
+        "data": {
+          "state": "producing"
+        },
+        "event_id": "order-8137bbb7aa7b96cc1c54dcdf5ab04afe7d967157050e325acbbecd4b4e71e8b5",
+        "order_id": "sample-order-001",
+        "store_id": "orbit-print",
+        "type": "order.advance"
+      },
+      "outcome": "applied",
+      "seq": 20
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "fulfillment",
+          "role": "fulfillment"
+        },
+        "data": {
+          "state": "review"
+        },
+        "event_id": "order-e91e848d02d917f696fcb7323b769c5d4a5ba86cd8be54df7971698b950a3d4c",
+        "order_id": "sample-order-001",
+        "store_id": "orbit-print",
+        "type": "order.advance"
+      },
+      "outcome": "applied",
+      "seq": 21
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "data": {
+          "state": "ready"
+        },
+        "event_id": "order-eb7687696f45b1c1ccd3f7469d1814446093752000ef69e544add374f7d4307b",
+        "order_id": "sample-order-001",
+        "store_id": "orbit-print",
+        "type": "order.advance"
+      },
+      "outcome": "applied",
+      "seq": 22
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "fulfillment",
+          "role": "fulfillment"
+        },
+        "data": {
+          "state": "fulfilled"
+        },
+        "event_id": "order-ab68a1c8b8f0d27b01f16cf8e5b5095f851ad6e8697804c92871f7c69659fab7",
+        "order_id": "sample-order-001",
+        "store_id": "orbit-print",
+        "type": "order.advance"
+      },
+      "outcome": "applied",
+      "seq": 23
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "data": {
+          "name": "Orbital Garden Studio",
+          "room": "Thumbnail room"
+        },
+        "event_id": "garden-thumbnails.register",
+        "store_id": "garden-thumbnails",
+        "type": "store.register"
+      },
+      "outcome": "applied",
+      "seq": 24
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "data": {
+          "kind": "thumbnail",
+          "title": "Build a tiny world",
+          "workflow_id": "garden-01"
+        },
+        "event_id": "workflow-e4486844229e1362696eb2da1c1a6af566f9e91817b5f45b6beb1728d42a7ea7",
+        "store_id": "garden-thumbnails",
+        "type": "workflow.queue"
+      },
+      "outcome": "applied",
+      "seq": 25
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-18f5c062d78374204ada638fef24960580148f9aa48c4f3c4e442baac54fd0f0",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:research",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 26
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "researcher",
+          "role": "researcher"
+        },
+        "event_id": "workflow-f80b60a8ab0be8d2e4952c8b76ae794478f8ed6bb6834db7bb5a9fecbf4a9c90",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:research",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 27
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-238e2a7e3e41b355583b62fd034d65fdd921281a43ad51282eef6cb885da3fa2",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:research",
+        "type": "task.accept"
+      },
+      "outcome": "applied",
+      "seq": 28
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-82ea8d0954ee694c797499935d12d55dd9532c70c3de3dbc19e0875de8713cff",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:brief",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 29
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "designer",
+          "role": "designer"
+        },
+        "event_id": "workflow-34c080d347276839e30bd5507c0f399630b049d162bff0543e4c703487683d82",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:brief",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 30
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "reviewer",
+          "role": "reviewer"
+        },
+        "event_id": "workflow-19ca9cc181962017878063afa497fedcb4b9d1a2d09337da3489bf480e65a78b",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:brief",
+        "type": "task.accept"
+      },
+      "outcome": "applied",
+      "seq": 31
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-8ad0fd2ea6d296654b8f2cecd47dcfbce45a964d212b435ab1cea217217326fc",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:produce",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 32
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "producer",
+          "role": "producer"
+        },
+        "data": {
+          "error": "Simulated interrupted render; no artifact was committed."
+        },
+        "event_id": "workflow-add47daf934fdbf558672fe83c2f7cf0187569489ea3a62325681059959dbdaf",
+        "store_id": "garden-thumbnails",
+        "task_id": "garden-01:produce",
+        "type": "task.fail"
+      },
+      "outcome": "applied",
+      "seq": 33
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "data": {
+          "name": "Fern Pixel Workshop",
+          "room": "Game asset room"
+        },
+        "event_id": "fern-game-assets.register",
+        "store_id": "fern-game-assets",
+        "type": "store.register"
+      },
+      "outcome": "applied",
+      "seq": 34
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "data": {
+          "kind": "sprite",
+          "title": "Fern Explorer",
+          "workflow_id": "explorer-01"
+        },
+        "event_id": "workflow-ca74cf523fda55a4b4ee34f8dae22e64123983c0cdd3f2a8bebf44864fcaa909",
+        "store_id": "fern-game-assets",
+        "type": "workflow.queue"
+      },
+      "outcome": "applied",
+      "seq": 35
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "coordinator",
+          "role": "coordinator"
+        },
+        "event_id": "workflow-363d0c03f91a63ede26cfee8a88c997fcefbe9f711afef1aa5246c69f6c3865c",
+        "store_id": "fern-game-assets",
+        "task_id": "explorer-01:research",
+        "type": "task.start"
+      },
+      "outcome": "applied",
+      "seq": 36
+    },
+    {
+      "event": {
+        "actor": {
+          "name": "researcher",
+          "role": "researcher"
+        },
+        "event_id": "workflow-64c0eb9aca17af5c742fbfbf8e583300fb470909621525380cb39e2ec35cb421",
+        "store_id": "fern-game-assets",
+        "task_id": "explorer-01:research",
+        "type": "task.finish"
+      },
+      "outcome": "applied",
+      "seq": 37
+    }
+  ],
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "schema_version": 1,
+  "stores": {
+    "fern-game-assets": {
+      "approvals": {},
+      "name": "Fern Pixel Workshop",
+      "orders": {},
+      "room": "Game asset room",
+      "tasks": {
+        "explorer-01:brief": {
+          "artifacts": [],
+          "attempts": 0,
+          "dependencies": [
+            "explorer-01:research"
+          ],
+          "error": null,
+          "id": "explorer-01:brief",
+          "max_attempts": 3,
+          "role": "designer",
+          "state": "queued",
+          "step": "brief",
+          "workflow_id": "explorer-01"
+        },
+        "explorer-01:produce": {
+          "artifacts": [],
+          "attempts": 0,
+          "dependencies": [
+            "explorer-01:brief"
+          ],
+          "error": null,
+          "id": "explorer-01:produce",
+          "max_attempts": 3,
+          "role": "producer",
+          "state": "queued",
+          "step": "produce",
+          "workflow_id": "explorer-01"
+        },
+        "explorer-01:publish": {
+          "artifacts": [],
+          "attempts": 0,
+          "dependencies": [
+            "explorer-01:review"
+          ],
+          "error": null,
+          "id": "explorer-01:publish",
+          "max_attempts": 3,
+          "role": "publisher",
+          "state": "queued",
+          "step": "publish",
+          "workflow_id": "explorer-01"
+        },
+        "explorer-01:research": {
+          "artifacts": [
+            "artifacts/fern-game-assets/explorer-01/research.json"
+          ],
+          "attempts": 1,
+          "dependencies": [],
+          "error": null,
+          "id": "explorer-01:research",
+          "max_attempts": 3,
+          "role": "researcher",
+          "state": "review",
+          "step": "research",
+          "workflow_id": "explorer-01"
+        },
+        "explorer-01:review": {
+          "artifacts": [],
+          "attempts": 0,
+          "dependencies": [
+            "explorer-01:produce"
+          ],
+          "error": null,
+          "id": "explorer-01:review",
+          "max_attempts": 3,
+          "role": "reviewer",
+          "state": "queued",
+          "step": "review",
+          "workflow_id": "explorer-01"
+        }
+      },
+      "workflows": {
+        "explorer-01": {
+          "kind": "sprite",
+          "title": "Fern Explorer",
+          "workflow_id": "explorer-01"
+        }
+      }
+    },
+    "garden-thumbnails": {
+      "approvals": {},
+      "name": "Orbital Garden Studio",
+      "orders": {},
+      "room": "Thumbnail room",
+      "tasks": {
+        "garden-01:brief": {
+          "artifacts": [
+            "artifacts/garden-thumbnails/garden-01/brief.json"
+          ],
+          "attempts": 1,
+          "dependencies": [
+            "garden-01:research"
+          ],
+          "error": null,
+          "id": "garden-01:brief",
+          "max_attempts": 3,
+          "role": "designer",
+          "state": "complete",
+          "step": "brief",
+          "workflow_id": "garden-01"
+        },
+        "garden-01:produce": {
+          "artifacts": [],
+          "attempts": 1,
+          "dependencies": [
+            "garden-01:brief"
+          ],
+          "error": "Simulated interrupted render; no artifact was committed.",
+          "id": "garden-01:produce",
+          "max_attempts": 3,
+          "role": "producer",
+          "state": "error",
+          "step": "produce",
+          "workflow_id": "garden-01"
+        },
+        "garden-01:publish": {
+          "artifacts": [],
+          "attempts": 0,
+          "dependencies": [
+            "garden-01:review"
+          ],
+          "error": null,
+          "id": "garden-01:publish",
+          "max_attempts": 3,
+          "role": "publisher",
+          "state": "queued",
+          "step": "publish",
+          "workflow_id": "garden-01"
+        },
+        "garden-01:research": {
+          "artifacts": [
+            "artifacts/garden-thumbnails/garden-01/research.json"
+          ],
+          "attempts": 1,
+          "dependencies": [],
+          "error": null,
+          "id": "garden-01:research",
+          "max_attempts": 3,
+          "role": "researcher",
+          "state": "complete",
+          "step": "research",
+          "workflow_id": "garden-01"
+        },
+        "garden-01:review": {
+          "artifacts": [],
+          "attempts": 0,
+          "dependencies": [
+            "garden-01:produce"
+          ],
+          "error": null,
+          "id": "garden-01:review",
+          "max_attempts": 3,
+          "role": "reviewer",
+          "state": "queued",
+          "step": "review",
+          "workflow_id": "garden-01"
+        }
+      },
+      "workflows": {
+        "garden-01": {
+          "kind": "thumbnail",
+          "title": "Build a tiny world",
+          "workflow_id": "garden-01"
+        }
+      }
+    },
+    "orbit-print": {
+      "approvals": {
+        "orbit-01:publish": {
+          "by": "Fictional operator",
+          "event_id": "workflow-b1b4103c6a8a132a1653e97cc68f66e2d0950774421af6024ed18786f069a7d8",
+          "evidence_hash": "4a8df23b238a71bb829b9bbdd8ac48f402c1808b56f82c415163a523dcafb60f",
+          "note": "SIMULATED DEMO decision: approved for local draft only."
+        }
+      },
+      "name": "Quiet Orbit Prints",
+      "orders": {
+        "sample-order-001": {
+          "artifact": "artifacts/orbit-print/orders/sample-order-001/fulfillment.json",
+          "fictional": true,
+          "id": "sample-order-001",
+          "listing_task_id": "orbit-01:publish",
+          "state": "fulfilled"
+        }
+      },
+      "room": "Product design room",
+      "tasks": {
+        "orbit-01:brief": {
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/brief.json"
+          ],
+          "attempts": 1,
+          "dependencies": [
+            "orbit-01:research"
+          ],
+          "error": null,
+          "id": "orbit-01:brief",
+          "max_attempts": 3,
+          "role": "designer",
+          "state": "complete",
+          "step": "brief",
+          "workflow_id": "orbit-01"
+        },
+        "orbit-01:produce": {
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/produce.svg"
+          ],
+          "attempts": 1,
+          "dependencies": [
+            "orbit-01:brief"
+          ],
+          "error": null,
+          "id": "orbit-01:produce",
+          "max_attempts": 3,
+          "role": "producer",
+          "state": "complete",
+          "step": "produce",
+          "workflow_id": "orbit-01"
+        },
+        "orbit-01:publish": {
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/publish.json"
+          ],
+          "attempts": 1,
+          "dependencies": [
+            "orbit-01:review"
+          ],
+          "error": null,
+          "id": "orbit-01:publish",
+          "max_attempts": 3,
+          "role": "publisher",
+          "state": "complete",
+          "step": "publish",
+          "workflow_id": "orbit-01"
+        },
+        "orbit-01:research": {
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/research.json"
+          ],
+          "attempts": 1,
+          "dependencies": [],
+          "error": null,
+          "id": "orbit-01:research",
+          "max_attempts": 3,
+          "role": "researcher",
+          "state": "complete",
+          "step": "research",
+          "workflow_id": "orbit-01"
+        },
+        "orbit-01:review": {
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/review.json"
+          ],
+          "attempts": 1,
+          "dependencies": [
+            "orbit-01:produce"
+          ],
+          "error": null,
+          "id": "orbit-01:review",
+          "max_attempts": 3,
+          "role": "reviewer",
+          "state": "complete",
+          "step": "review",
+          "workflow_id": "orbit-01"
+        }
+      },
+      "workflows": {
+        "orbit-01": {
+          "kind": "product",
+          "title": "A LITTLE SPACE",
+          "workflow_id": "orbit-01"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "review_record",
+  "checklist": [
+    "Inspect original geometry",
+    "Check readability and dimensions",
+    "Confirm listing stays local"
+  ],
+  "evidence_hash": "ba2392bfc2ea2b5a95bc769286210751c167baa363603acb9ec77dc170497e23",
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "review_scope": "Illustrative fixture review; user must inspect assets for real use",
+  "store_id": "orbit-print",
+  "title": "A LITTLE SPACE",
+  "workflow_id": "orbit-01"
+}

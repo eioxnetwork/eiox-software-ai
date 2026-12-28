@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "kind": "independent_workflow_templates",
+  "source_reference": "ultron-androo-ecosystem-tour-2",
+  "classification_basis": [
+    "asset_type",
+    "practical_use"
+  ],
+  "workflows": [
+    {
+      "id": "product-production",
+      "asset_type": "commerce workflow",
+      "practical_use": "Produce a reviewable product listing and fulfillment packet",
+      "steps": [
+        {
+          "id": "research",
+          "prompt": "prompt-templates/01-research-brief.md",
+          "output": "research-brief.json"
+        },
+        {
+          "id": "dispatch",
+          "prompt": "prompt-templates/02-coordinator.md",
+          "output": "task-graph.json"
+        },
+        {
+          "id": "design",
+          "prompt": "prompt-templates/03-product-design.md",
+          "output": [
+            "design.svg",
+            "placement.json"
+          ]
+        },
+        {
+          "id": "review",
+          "output": "review-decision.json"
+        },
+        {
+          "id": "listing",
+          "prompt": "prompt-templates/04-listing-and-order.md",
+          "output": "listing-draft.json"
+        },
+        {
+          "id": "order",
+          "prompt": "prompt-templates/04-listing-and-order.md",
+          "output": "fulfillment-record.json"
+        }
+      ]
+    },
+    {
+      "id": "thumbnail-service",
+      "asset_type": "creative service workflow",
+      "practical_use": "Turn a video brief into editable thumbnail deliverables",
+      "steps": [
+        {
+          "id": "brief",
+          "prompt": "prompt-templates/01-research-brief.md"
+        },
+        {
+          "id": "compose",
+          "prompt": "prompt-templates/05-thumbnail-delivery.md"
+        },
+        {
+          "id": "review",
+          "output": "review-decision.json"
+        },
+        {
+          "id": "deliver",
+          "output": [
+            "thumbnail.svg",
+            "delivery-manifest.json"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "game-asset-pack",
+      "asset_type": "2D asset workflow",
+      "practical_use": "Produce a consistent reusable sprite pack",
+      "steps": [
+        {
+          "id": "brief",
+          "prompt": "prompt-templates/01-research-brief.md"
+        },
+        {
+          "id": "generate",
+          "prompt": "prompt-templates/06-asset-pack.md"
+        },
+        {
+          "id": "verify",
+          "output": "asset-index.json"
+        },
+        {
+          "id": "review",
+          "output": "review-decision.json"
+        }
+      ]
+    }
+  ],
+  "additional_source_lanes": [
+    {
+      "type": "blog and affiliate workflow",
+      "anchor_seconds": [
+        119.42,
+        125.22
+      ],
+      "reuse": "Research -> source-supported article -> disclosure/review -> publication draft",
+      "status": "reference recipe only; not implemented"
+    },
+    {
+      "type": "software prototyping workflow",
+      "anchor_seconds": [
+        125.32,
+        127.3
+      ],
+      "reuse": "Requirements -> implementation -> test -> runnable package",
+      "status": "reference recipe only; no original source disclosed"
+    },
+    {
+      "type": "music production workflow",
+      "anchor_seconds": [
+        127.72,
+        129.46
+      ],
+      "reuse": "Brief -> composition/arrangement -> audio review -> stems/export",
+      "status": "reference recipe only; no original music engine disclosed"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ultron-androo-ecosystem-tour-2",
+  "role": "reusable-reference",
+  "creator_attribution": "@ANDROO.AGI visible watermark; indexed public mirror attributes @androoagi",
+  "original_library_file_id": "libfile_f240b77785688191939d947f2a246007",
+  "original_filename": "b4ab369bf750485484d9b80d1f24df04.MP4",
+  "original_bytes": 356016656,
+  "original_sha256": "fcc4b014b00ee93d2054d1d7761f9e1791732ae4ae8a6d2450998ae5ee489fc9",
+  "original_repo_path": "media/collections/upload-recovery-20261106-batch2/originals/october10/oct10-upload_source_c57eca374b79bc9c8bfd09f4/b4ab369bf750485484d9b80d1f24df04.MP4",
+  "public_context_url": "https://veria.me/source/tiktok:androoagi:7646249622893038879",
+  "restricted_original_tiktok_route": "not retried",
+  "classification": {
+    "asset_types": [
+      "orchestration code study",
+      "workflow templates",
+      "dashboard interaction reference",
+      "video reference frames",
+      "data schemas",
+      "prompt templates"
+    ],
+    "practical_uses": [
+      "coordinate specialist workers",
+      "inspect task and agent state",
+      "route research into production",
+      "review product and service deliverables",
+      "track store-scoped order fulfillment"
+    ],
+    "optional_related_tags": [
+      "Command Center"
+    ],
+    "not_an_app_integration_assignment": true
+  },
+  "user_selection": "ALL THE ABOVE; reusable reference, not limited to Command Center; classification by type and use",
+  "rights": {
+    "source_video_and_frames": "User-supplied reference cleared for unchanged private preservation; creator rights retained, no public media redistribution grant inferred.",
+    "original_new_code_and_templates": "Independent reference-study implementation; see code license. Not recovered creator source."
+  },
+  "coverage": {
+    "machine_transcript_seconds": [
+      0,
+      178.494
+    ],
+    "transcript_review": "Entire retained47segment ASR read; coherent review from prior phase reused. Machine transcription is not human listening.",
+    "new_visual_frame_seconds": [
+      15,
+      29,
+      49,
+      96,
+      122,
+      158
+    ],
+    "prior_visual_review": "Prior bounded dense visual review carried forward by exact original hash; no new full-motion review claimed.",
+    "original_source_code": "not provided",
+    "creator_prompts": "not provided; visible UI workflow labels are not complete prompts",
+    "business_metrics": "Shown/narrated publisher claims, not verified revenue or automation performance"
+  }
+}

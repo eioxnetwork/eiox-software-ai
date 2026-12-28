@@ -1,0 +1,454 @@
+{
+  "coordinator": {
+    "function": "Schedule ready tasks; isolate store work; record retries",
+    "role": "coordinator"
+  },
+  "event_count": 72,
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "rooms": [
+    {
+      "agents": [
+        {
+          "assigned_room": "Game asset room",
+          "current_assignments": [],
+          "home_function": "research",
+          "role": "researcher"
+        },
+        {
+          "assigned_room": "Game asset room",
+          "current_assignments": [],
+          "home_function": "brief",
+          "role": "designer"
+        },
+        {
+          "assigned_room": "Game asset room",
+          "current_assignments": [],
+          "home_function": "produce",
+          "role": "producer"
+        },
+        {
+          "assigned_room": "Game asset room",
+          "current_assignments": [],
+          "home_function": "review",
+          "role": "reviewer"
+        },
+        {
+          "assigned_room": "Game asset room",
+          "current_assignments": [],
+          "home_function": "publish",
+          "role": "publisher"
+        }
+      ],
+      "counts": {
+        "complete": 5,
+        "error": 0,
+        "queued": 0,
+        "review": 0,
+        "running": 0
+      },
+      "name": "Fern Pixel Workshop",
+      "orders": [
+        {
+          "artifact": "artifacts/fern-game-assets/orders/sample-order-001/fulfillment.json",
+          "fictional": true,
+          "id": "sample-order-001",
+          "listing_task_id": "explorer-01:publish",
+          "state": "fulfilled"
+        }
+      ],
+      "room": "Game asset room",
+      "store_id": "fern-game-assets",
+      "tasks": [
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/fern-game-assets/explorer-01/research.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [],
+          "error": null,
+          "id": "explorer-01:research",
+          "max_attempts": 3,
+          "role": "researcher",
+          "state": "complete",
+          "step": "research",
+          "workflow_id": "explorer-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/fern-game-assets/explorer-01/brief.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "explorer-01:research"
+          ],
+          "error": null,
+          "id": "explorer-01:brief",
+          "max_attempts": 3,
+          "role": "designer",
+          "state": "complete",
+          "step": "brief",
+          "workflow_id": "explorer-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/fern-game-assets/explorer-01/produce.svg"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "explorer-01:brief"
+          ],
+          "error": null,
+          "id": "explorer-01:produce",
+          "max_attempts": 3,
+          "role": "producer",
+          "state": "complete",
+          "step": "produce",
+          "workflow_id": "explorer-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/fern-game-assets/explorer-01/review.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "explorer-01:produce"
+          ],
+          "error": null,
+          "id": "explorer-01:review",
+          "max_attempts": 3,
+          "role": "reviewer",
+          "state": "complete",
+          "step": "review",
+          "workflow_id": "explorer-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": true,
+          "artifacts": [
+            "artifacts/fern-game-assets/explorer-01/publish.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "explorer-01:review"
+          ],
+          "error": null,
+          "id": "explorer-01:publish",
+          "max_attempts": 3,
+          "role": "publisher",
+          "state": "complete",
+          "step": "publish",
+          "workflow_id": "explorer-01"
+        }
+      ]
+    },
+    {
+      "agents": [
+        {
+          "assigned_room": "Thumbnail room",
+          "current_assignments": [],
+          "home_function": "research",
+          "role": "researcher"
+        },
+        {
+          "assigned_room": "Thumbnail room",
+          "current_assignments": [],
+          "home_function": "brief",
+          "role": "designer"
+        },
+        {
+          "assigned_room": "Thumbnail room",
+          "current_assignments": [],
+          "home_function": "produce",
+          "role": "producer"
+        },
+        {
+          "assigned_room": "Thumbnail room",
+          "current_assignments": [],
+          "home_function": "review",
+          "role": "reviewer"
+        },
+        {
+          "assigned_room": "Thumbnail room",
+          "current_assignments": [],
+          "home_function": "publish",
+          "role": "publisher"
+        }
+      ],
+      "counts": {
+        "complete": 5,
+        "error": 0,
+        "queued": 0,
+        "review": 0,
+        "running": 0
+      },
+      "name": "Orbital Garden Studio",
+      "orders": [
+        {
+          "artifact": "artifacts/garden-thumbnails/orders/sample-order-001/fulfillment.json",
+          "fictional": true,
+          "id": "sample-order-001",
+          "listing_task_id": "garden-01:publish",
+          "state": "fulfilled"
+        }
+      ],
+      "room": "Thumbnail room",
+      "store_id": "garden-thumbnails",
+      "tasks": [
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/garden-thumbnails/garden-01/research.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [],
+          "error": null,
+          "id": "garden-01:research",
+          "max_attempts": 3,
+          "role": "researcher",
+          "state": "complete",
+          "step": "research",
+          "workflow_id": "garden-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/garden-thumbnails/garden-01/brief.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "garden-01:research"
+          ],
+          "error": null,
+          "id": "garden-01:brief",
+          "max_attempts": 3,
+          "role": "designer",
+          "state": "complete",
+          "step": "brief",
+          "workflow_id": "garden-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/garden-thumbnails/garden-01/produce.svg"
+          ],
+          "attempts": 2,
+          "blocked_by": [],
+          "dependencies": [
+            "garden-01:brief"
+          ],
+          "error": null,
+          "id": "garden-01:produce",
+          "max_attempts": 3,
+          "role": "producer",
+          "state": "complete",
+          "step": "produce",
+          "workflow_id": "garden-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/garden-thumbnails/garden-01/review.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "garden-01:produce"
+          ],
+          "error": null,
+          "id": "garden-01:review",
+          "max_attempts": 3,
+          "role": "reviewer",
+          "state": "complete",
+          "step": "review",
+          "workflow_id": "garden-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": true,
+          "artifacts": [
+            "artifacts/garden-thumbnails/garden-01/publish.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "garden-01:review"
+          ],
+          "error": null,
+          "id": "garden-01:publish",
+          "max_attempts": 3,
+          "role": "publisher",
+          "state": "complete",
+          "step": "publish",
+          "workflow_id": "garden-01"
+        }
+      ]
+    },
+    {
+      "agents": [
+        {
+          "assigned_room": "Product design room",
+          "current_assignments": [],
+          "home_function": "research",
+          "role": "researcher"
+        },
+        {
+          "assigned_room": "Product design room",
+          "current_assignments": [],
+          "home_function": "brief",
+          "role": "designer"
+        },
+        {
+          "assigned_room": "Product design room",
+          "current_assignments": [],
+          "home_function": "produce",
+          "role": "producer"
+        },
+        {
+          "assigned_room": "Product design room",
+          "current_assignments": [],
+          "home_function": "review",
+          "role": "reviewer"
+        },
+        {
+          "assigned_room": "Product design room",
+          "current_assignments": [],
+          "home_function": "publish",
+          "role": "publisher"
+        }
+      ],
+      "counts": {
+        "complete": 5,
+        "error": 0,
+        "queued": 0,
+        "review": 0,
+        "running": 0
+      },
+      "name": "Quiet Orbit Prints",
+      "orders": [
+        {
+          "artifact": "artifacts/orbit-print/orders/sample-order-001/fulfillment.json",
+          "fictional": true,
+          "id": "sample-order-001",
+          "listing_task_id": "orbit-01:publish",
+          "state": "fulfilled"
+        }
+      ],
+      "room": "Product design room",
+      "store_id": "orbit-print",
+      "tasks": [
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/research.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [],
+          "error": null,
+          "id": "orbit-01:research",
+          "max_attempts": 3,
+          "role": "researcher",
+          "state": "complete",
+          "step": "research",
+          "workflow_id": "orbit-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/brief.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "orbit-01:research"
+          ],
+          "error": null,
+          "id": "orbit-01:brief",
+          "max_attempts": 3,
+          "role": "designer",
+          "state": "complete",
+          "step": "brief",
+          "workflow_id": "orbit-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/produce.svg"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "orbit-01:brief"
+          ],
+          "error": null,
+          "id": "orbit-01:produce",
+          "max_attempts": 3,
+          "role": "producer",
+          "state": "complete",
+          "step": "produce",
+          "workflow_id": "orbit-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": null,
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/review.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "orbit-01:produce"
+          ],
+          "error": null,
+          "id": "orbit-01:review",
+          "max_attempts": 3,
+          "role": "reviewer",
+          "state": "complete",
+          "step": "review",
+          "workflow_id": "orbit-01"
+        },
+        {
+          "approval_required": false,
+          "approval_valid": true,
+          "artifacts": [
+            "artifacts/orbit-print/orbit-01/publish.json"
+          ],
+          "attempts": 1,
+          "blocked_by": [],
+          "dependencies": [
+            "orbit-01:review"
+          ],
+          "error": null,
+          "id": "orbit-01:publish",
+          "max_attempts": 3,
+          "role": "publisher",
+          "state": "complete",
+          "step": "publish",
+          "workflow_id": "orbit-01"
+        }
+      ]
+    }
+  ]
+}

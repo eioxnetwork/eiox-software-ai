@@ -1,0 +1,128 @@
+{
+  "artifact_reference_checks": {
+    "demo-in-progress": {
+      "events": 37,
+      "existing_artifacts": 9
+    },
+    "demo-output": {
+      "events": 72,
+      "existing_artifacts": 18
+    }
+  },
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "replay",
+        "--state",
+        "<temporary-check-directory>/state",
+        "--events",
+        "fixtures/demo.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"applied\": 72,\n  \"duplicates\": 1,\n  \"state\": \"<temporary-check-directory>/state\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "replay",
+        "--state",
+        "<temporary-check-directory>/state",
+        "--events",
+        "fixtures/demo.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"applied\": 0,\n  \"duplicates\": 73,\n  \"state\": \"<temporary-check-directory>/state\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "save",
+        "--state",
+        "<temporary-check-directory>/state",
+        "--output",
+        "<temporary-check-directory>/checkpoint"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"saved\": \"<temporary-check-directory>/checkpoint\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "snapshot",
+        "--state",
+        "<temporary-check-directory>/state"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "JSON parsed successfully; exact equality/count assertions passed."
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "snapshot",
+        "--state",
+        "<temporary-check-directory>/checkpoint"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "JSON parsed successfully; exact equality/count assertions passed."
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "export",
+        "--state",
+        "<temporary-check-directory>/state",
+        "--output",
+        "/Users/eiox/Documents/Codex/2026-11-05/task-2/meaningful-collections-20261106/agent-orchestration/ultron-study/code/demo-output"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"saved\": \"/Users/eiox/Documents/Codex/2026-11-05/task-2/meaningful-collections-20261106/agent-orchestration/ultron-study/code/demo-output\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "replay.py",
+        "timeline",
+        "--state",
+        "<temporary-check-directory>/checkpoint"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "JSON parsed successfully; exact equality/count assertions passed."
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stderr": "test_approval_rejects_changed_artifact (test_replay.ReplayIntegrationTests) ... ok\ntest_artifacts_valid_and_portable_export (test_replay.ReplayIntegrationTests) ... ok\ntest_cross_store_approval_and_order_isolation (test_replay.ReplayIntegrationTests) ... ok\ntest_dependencies_only_open_after_completion (test_replay.ReplayIntegrationTests) ... ok\ntest_duplicate_idempotence_survives_reopen_and_conflicts_fail (test_replay.ReplayIntegrationTests) ... ok\ntest_explicit_approval_before_any_listing_artifact (test_replay.ReplayIntegrationTests) ... ok\ntest_listing_acceptance_checks_approval_again (test_replay.ReplayIntegrationTests) ... ok\ntest_malformed_event_type_is_a_domain_error (test_replay.ReplayIntegrationTests) ... ok\ntest_retry_limit (test_replay.ReplayIntegrationTests) ... ok\ntest_retry_persists_failure_then_recovers (test_replay.ReplayIntegrationTests) ... ok\ntest_reusable_builder_event_ids_are_bounded_and_unambiguous (test_replay.ReplayIntegrationTests) ... ok\ntest_unsafe_workflow_path_rejected_without_mutation (test_replay.ReplayIntegrationTests) ... ok\ntest_wrong_role_and_early_approval_rejected (test_replay.ReplayIntegrationTests) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.158s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "demo_duplicate_deliveries": 1,
+  "demo_svg_count": 3,
+  "intermediate_checkpoint_resume_matches_final_dashboard": true,
+  "notice": "Actual local verification of this illustrative reconstruction; not validation of creator claims.",
+  "python_version": "3.9.6",
+  "test_count": 13,
+  "tests_passed": true,
+  "unique_demo_events": 72
+}

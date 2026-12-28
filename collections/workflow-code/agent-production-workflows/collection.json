@@ -1,0 +1,117 @@
+{
+  "collection_id": "ultron-androo-ecosystem-tour-2",
+  "original_registry_id": "oct10-upload_source_c57eca374b79bc9c8bfd09f4",
+  "classification": [
+    "asset_type",
+    "practical_use"
+  ],
+  "source": "SOURCE.json",
+  "assets": [
+    {
+      "id": "ultron-orchestration-study",
+      "asset_type": "runnable code study",
+      "practical_uses": [
+        "coordinate dependent tasks",
+        "retry failed work",
+        "save and inspect worker state"
+      ],
+      "path": "code/",
+      "origin": "independent reconstruction",
+      "status": "available_verified",
+      "verification": "code/verification.json"
+    },
+    {
+      "id": "ultron-workflow-recipes",
+      "asset_type": "workflow templates",
+      "practical_uses": [
+        "research to original product brief",
+        "listing and order handoff",
+        "thumbnail production",
+        "game asset packaging"
+      ],
+      "path": "workflows.json",
+      "origin": "independent source-grounded reconstruction",
+      "status": "available"
+    },
+    {
+      "id": "ultron-prompt-pack",
+      "asset_type": "prompt templates",
+      "practical_uses": [
+        "research briefs",
+        "task decomposition",
+        "product designs",
+        "listing drafts",
+        "thumbnail delivery",
+        "sprite packs"
+      ],
+      "path": "prompt-templates/",
+      "origin": "new EIOX templates; creator prompts unavailable",
+      "status": "available"
+    },
+    {
+      "id": "ultron-dashboard-patterns",
+      "asset_type": "interface and data reference",
+      "practical_uses": [
+        "inspect agent roles and assignments",
+        "show business workflow status",
+        "map controls to explicit states"
+      ],
+      "path": "dashboard-pattern.json",
+      "origin": "visible source fields plus labeled inferred data model",
+      "status": "available"
+    },
+    {
+      "id": "ultron-workflow-graph",
+      "asset_type": "editable diagram",
+      "practical_uses": [
+        "explain worker handoffs",
+        "plan artifact and review dependencies"
+      ],
+      "path": "workflow.mmd",
+      "origin": "new EIOX diagram",
+      "status": "available"
+    },
+    {
+      "id": "ultron-anchored-reference-frames",
+      "asset_type": "video-derived reference images",
+      "practical_uses": [
+        "compare interface structure",
+        "refer to visible pipeline and asset gallery"
+      ],
+      "path": "reference-frames/",
+      "origin": "six extracted source frames, creator rights retained",
+      "status": "available"
+    },
+    {
+      "id": "ultron-original-svg-examples",
+      "asset_type": "editable vector assets",
+      "practical_uses": [
+        "adapt an original print design",
+        "reuse a thumbnail composition",
+        "inspect a four-frame game sprite sheet"
+      ],
+      "path": "code/demo-output/artifacts/",
+      "origin": "independently authored deterministic examples",
+      "status": "available_verified"
+    }
+  ],
+  "connections": [
+    {
+      "name": "Command Center",
+      "role": "optional reference connection explicitly mentioned by user; no integration assignment"
+    }
+  ],
+  "delivery": {
+    "local": "available_and_verified",
+    "cloud": "https://chatgpt.com/api/library/files/libfile_5f4f634e4f488191acf71c4b37ab3c90/download",
+    "github": "published_and_verified",
+    "github_commit": "54a19a4c765c69e7bc56efc63c408c31dba65887",
+    "github_path": "collections/workflow-code/agent-production-workflows"
+  },
+  "coverage": "One source reference collection; not the complete user corpus.",
+  "limitations": [
+    "HOLD/BOOST are source interface references only; pause/priority scheduling is not implemented in the replay engine.",
+    "Three production flows are runnable; other source lanes remain labeled recipes.",
+    "Roles are local assertions and fictional fixture approvals, not authenticated agents or actual human approval."
+  ]
+}

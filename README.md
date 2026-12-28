@@ -8,7 +8,7 @@ Private, owner-controlled repository. The existing [EIOX ecosystem source archiv
 
 ### First source packet
 
-- [collections/workflow-code/agent-production-workflows](https://github.com/eioxnetwork/eiox-ecosystem/tree/cb9c1648906db949af9d33d09e131af72010e7d6/collections/workflow-code/agent-production-workflows) (pinned at `cb9c1648906db949af9d33d09e131af72010e7d6`). Files will be copied under their original paths when verified; until the migration commit lands this entry is a source pointer only.
+- [collections/workflow-code/agent-production-workflows](https://github.com/eioxnetwork/eiox-ecosystem/tree/cb9c1648906db949af9d33d09e131af72010e7d6/collections/workflow-code/agent-production-workflows) (pinned at `cb9c1648906db949af9d33d09e131af72010e7d6`). Migrated 54 original files (246,621 bytes), with all blob SHAs matched. [Open the imported packet](collections/workflow-code/agent-production-workflows/) and [migration manifest](MIGRATION-2026-12-28.json). 7 third-party reference-frame files retained in the original archive, not copied.
 
 ### Additional candidate source packages (not yet copied)
 

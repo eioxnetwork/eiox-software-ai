@@ -1,0 +1,22 @@
+{
+  "approval": {
+    "by": "Fictional operator",
+    "event_id": "workflow-ae75c159905d0e5ea98f5db7368caa419cf9a7d1b0f7f5fb65a61d687c93cda5",
+    "evidence_hash": "a75fa1400af1d9535717d5cc664e12e3c63959b19ebc958f5f65ac0e5e1bb04d",
+    "note": "SIMULATED DEMO decision: approved for local draft only."
+  },
+  "asset_paths": [
+    "artifacts/fern-game-assets/explorer-01/produce.svg"
+  ],
+  "asset_type": "mock_listing",
+  "channel": "mock_asset_service",
+  "description": "Original fictional demonstration asset; no actual marketplace listing.",
+  "external_listing_id": null,
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "price": null,
+  "published": false,
+  "status": "approved_draft",
+  "store_id": "fern-game-assets",
+  "title": "Fern Explorer",
+  "workflow_id": "explorer-01"
+}

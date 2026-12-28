@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<title>Build a tiny world</title><desc>Original title-card composition, fictional tutorial.</desc>
+<rect width="1280" height="720" fill="#132b37"/><circle cx="1010" cy="340" r="250" fill="#bde394"/>
+<ellipse cx="1010" cy="340" rx="160" ry="235" fill="none" stroke="#234b4c" stroke-width="7" transform="rotate(35 1010 340)"/>
+<path d="M1010 510V260M1010 390q-140-110-145-30q30 90 145 30M1010 330q100-130 130-50q-10 80-130 50" fill="#f4d488" stroke="#234b4c" stroke-width="12"/>
+<rect x="60" y="70" width="240" height="48" rx="12" fill="#f4d488"/><text x="80" y="103" font-family="sans-serif" font-size="25" fill="#132b37">FICTIONAL DEMO</text>
+<text x="60" y="290" font-family="sans-serif" font-weight="bold" font-size="78" fill="#fff4db">ORBITAL</text><text x="60" y="385" font-family="sans-serif" font-weight="bold" font-size="78" fill="#bde394">GARDEN</text>
+<text x="65" y="490" font-family="sans-serif" font-size="30" fill="#fff4db">Build a tiny world</text></svg>

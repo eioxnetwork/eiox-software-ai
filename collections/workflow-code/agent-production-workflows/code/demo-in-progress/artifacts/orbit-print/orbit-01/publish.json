@@ -1,0 +1,22 @@
+{
+  "approval": {
+    "by": "Fictional operator",
+    "event_id": "workflow-b1b4103c6a8a132a1653e97cc68f66e2d0950774421af6024ed18786f069a7d8",
+    "evidence_hash": "4a8df23b238a71bb829b9bbdd8ac48f402c1808b56f82c415163a523dcafb60f",
+    "note": "SIMULATED DEMO decision: approved for local draft only."
+  },
+  "asset_paths": [
+    "artifacts/orbit-print/orbit-01/produce.svg"
+  ],
+  "asset_type": "mock_listing",
+  "channel": "mock_etsy",
+  "description": "Original fictional demonstration asset; no actual marketplace listing.",
+  "external_listing_id": null,
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "price": null,
+  "published": false,
+  "status": "approved_draft",
+  "store_id": "orbit-print",
+  "title": "A LITTLE SPACE",
+  "workflow_id": "orbit-01"
+}

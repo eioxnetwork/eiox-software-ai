@@ -1,0 +1,15 @@
+{
+  "asset_type": "research_note",
+  "evidence_status": "Demo assumptions, not market research or verified demand",
+  "method": "Fictional customer constraints; no competitor copying",
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "observations": [
+    "Readable at small sizes",
+    "Limited palette",
+    "Original geometric motif"
+  ],
+  "practical_use": "Turn a customer need into explicit production constraints",
+  "store_id": "fern-game-assets",
+  "title": "Fern Explorer",
+  "workflow_id": "explorer-01"
+}

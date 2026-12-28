@@ -1,0 +1,22 @@
+{
+  "approval": {
+    "by": "Fictional operator",
+    "event_id": "workflow-a2e02c3e24ee7d44088d30a5d8beb77dfc33b41709d5afbd4a01ca7fa422af38",
+    "evidence_hash": "3997bffd6cfdc7fe9d8348220d0ea0d97c9a12f22610eb6e2d2ceb912393fc9c",
+    "note": "SIMULATED DEMO decision: approved for local draft only."
+  },
+  "asset_paths": [
+    "artifacts/garden-thumbnails/garden-01/produce.svg"
+  ],
+  "asset_type": "mock_listing",
+  "channel": "mock_asset_service",
+  "description": "Original fictional demonstration asset; no actual marketplace listing.",
+  "external_listing_id": null,
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "price": null,
+  "published": false,
+  "status": "approved_draft",
+  "store_id": "garden-thumbnails",
+  "title": "Build a tiny world",
+  "workflow_id": "garden-01"
+}

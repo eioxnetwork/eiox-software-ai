@@ -1,0 +1,10 @@
+{
+  "delivery": "Local manifest only; nothing shipped, sent, or sold.",
+  "listing_artifacts": [
+    "artifacts/orbit-print/orbit-01/publish.json"
+  ],
+  "mode": "local_simulation",
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "order_id": "sample-order-001",
+  "store_id": "orbit-print"
+}

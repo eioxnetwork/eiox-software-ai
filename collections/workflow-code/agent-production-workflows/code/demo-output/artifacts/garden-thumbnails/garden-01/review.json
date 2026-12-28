@@ -1,0 +1,14 @@
+{
+  "asset_type": "review_record",
+  "checklist": [
+    "Inspect original geometry",
+    "Check readability and dimensions",
+    "Confirm listing stays local"
+  ],
+  "evidence_hash": "395c31e5072972c14310de53a77bff14997e374475f54279472695391acb04ad",
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "review_scope": "Illustrative fixture review; user must inspect assets for real use",
+  "store_id": "garden-thumbnails",
+  "title": "Build a tiny world",
+  "workflow_id": "garden-01"
+}

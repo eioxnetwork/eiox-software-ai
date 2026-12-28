@@ -1,0 +1,1088 @@
+[
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "name": "Quiet Orbit Prints",
+        "room": "Product design room"
+      },
+      "event_id": "orbit-print.register",
+      "store_id": "orbit-print",
+      "type": "store.register"
+    },
+    "outcome": "applied",
+    "seq": 1
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "kind": "product",
+        "title": "A LITTLE SPACE",
+        "workflow_id": "orbit-01"
+      },
+      "event_id": "workflow-650eed452580260ea007b92f7388f7d08381598ce581b5ab5ecc12d490f2d183",
+      "store_id": "orbit-print",
+      "type": "workflow.queue"
+    },
+    "outcome": "applied",
+    "seq": 2
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-4b194dae983f21a4c5f3e9461b2f6fa912251b71ab87bb261ffdbca1a595ff92",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:research",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 3
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "researcher",
+        "role": "researcher"
+      },
+      "event_id": "workflow-42ded9d11c1ea43745c338dd85e1eb171f33dab41dbf2e40bc7ebfb7af7bbcd6",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:research",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 4
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-2b4eaf1185f5b1044b355be11ab69a938e95d7a5f8f023f89f508846ca19093a",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:research",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 5
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-4419de5dffa79643fa8e053f1e653df553cbf7f42a6f5715c25d37db77e5532f",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:brief",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 6
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "designer",
+        "role": "designer"
+      },
+      "event_id": "workflow-7fd0dc4ffcb7919e4d4bfa88466ffa21056214c2c22c7309f50564ce15cdf1c9",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:brief",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 7
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-7b0687a4dea3a768217d405476bab6ddbe0b76d1ab8ae2ae0f9143440bc6f88a",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:brief",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 8
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-cb274acb6ec2e5bee4354ff6e1bee821faf60754c17e1b459b6cbd7f4351de65",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:produce",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 9
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "producer",
+        "role": "producer"
+      },
+      "event_id": "workflow-0237c27225c5cca60471a28bf851ee78aec189d12c9e04cc7074a87c7334a4b4",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:produce",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 10
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-437573997054d4a1c908c0c4a7e472e91d765b08765250b6b825b03cae2b5578",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:produce",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 11
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-7277f70bbabc709b038575d78a573a9e5687fa123585e7a301fc66aa9c81639c",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:review",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 12
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-e1aeb31f4c82093600abf509176e57fe4c011d84c439a942d2b3aa358038236b",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:review",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 13
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-a7690db4cfd8c780c5aa322682f03073a96b9a6da88cc653cb4ea93c3e3114b1",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:review",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 14
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "Fictional operator",
+        "role": "human"
+      },
+      "data": {
+        "note": "SIMULATED DEMO decision: approved for local draft only."
+      },
+      "event_id": "workflow-b1b4103c6a8a132a1653e97cc68f66e2d0950774421af6024ed18786f069a7d8",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:publish",
+      "type": "approval.grant"
+    },
+    "outcome": "applied",
+    "seq": 15
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-47627dbd4598dfaf4804aa348bc2a2d66b4bd1c2d224a87b034ddd16d05c04b9",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:publish",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 16
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "publisher",
+        "role": "publisher"
+      },
+      "event_id": "workflow-54cd332806d4704ff6be84fe0f0db85e4669ee940e7a430bc6a252044307c9b6",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:publish",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 17
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-ee533c6cde43a9eb395021e798633ede06d5bde12beed3732a6908e3e5675772",
+      "store_id": "orbit-print",
+      "task_id": "orbit-01:publish",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 18
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "listing_task_id": "orbit-01:publish"
+      },
+      "event_id": "order-e8e77ef0c01871dfc9fb1fc52d3710cf9cece21e928a1df9d0f15ff4010502d5",
+      "order_id": "sample-order-001",
+      "store_id": "orbit-print",
+      "type": "order.place"
+    },
+    "outcome": "applied",
+    "seq": 19
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "producing"
+      },
+      "event_id": "order-8137bbb7aa7b96cc1c54dcdf5ab04afe7d967157050e325acbbecd4b4e71e8b5",
+      "order_id": "sample-order-001",
+      "store_id": "orbit-print",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 20
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "review"
+      },
+      "event_id": "order-e91e848d02d917f696fcb7323b769c5d4a5ba86cd8be54df7971698b950a3d4c",
+      "order_id": "sample-order-001",
+      "store_id": "orbit-print",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 21
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "data": {
+        "state": "ready"
+      },
+      "event_id": "order-eb7687696f45b1c1ccd3f7469d1814446093752000ef69e544add374f7d4307b",
+      "order_id": "sample-order-001",
+      "store_id": "orbit-print",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 22
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "fulfilled"
+      },
+      "event_id": "order-ab68a1c8b8f0d27b01f16cf8e5b5095f851ad6e8697804c92871f7c69659fab7",
+      "order_id": "sample-order-001",
+      "store_id": "orbit-print",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 23
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "name": "Orbital Garden Studio",
+        "room": "Thumbnail room"
+      },
+      "event_id": "garden-thumbnails.register",
+      "store_id": "garden-thumbnails",
+      "type": "store.register"
+    },
+    "outcome": "applied",
+    "seq": 24
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "kind": "thumbnail",
+        "title": "Build a tiny world",
+        "workflow_id": "garden-01"
+      },
+      "event_id": "workflow-e4486844229e1362696eb2da1c1a6af566f9e91817b5f45b6beb1728d42a7ea7",
+      "store_id": "garden-thumbnails",
+      "type": "workflow.queue"
+    },
+    "outcome": "applied",
+    "seq": 25
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-18f5c062d78374204ada638fef24960580148f9aa48c4f3c4e442baac54fd0f0",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:research",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 26
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "researcher",
+        "role": "researcher"
+      },
+      "event_id": "workflow-f80b60a8ab0be8d2e4952c8b76ae794478f8ed6bb6834db7bb5a9fecbf4a9c90",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:research",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 27
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-238e2a7e3e41b355583b62fd034d65fdd921281a43ad51282eef6cb885da3fa2",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:research",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 28
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-82ea8d0954ee694c797499935d12d55dd9532c70c3de3dbc19e0875de8713cff",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:brief",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 29
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "designer",
+        "role": "designer"
+      },
+      "event_id": "workflow-34c080d347276839e30bd5507c0f399630b049d162bff0543e4c703487683d82",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:brief",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 30
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-19ca9cc181962017878063afa497fedcb4b9d1a2d09337da3489bf480e65a78b",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:brief",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 31
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-8ad0fd2ea6d296654b8f2cecd47dcfbce45a964d212b435ab1cea217217326fc",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:produce",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 32
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "producer",
+        "role": "producer"
+      },
+      "data": {
+        "error": "Simulated interrupted render; no artifact was committed."
+      },
+      "event_id": "workflow-add47daf934fdbf558672fe83c2f7cf0187569489ea3a62325681059959dbdaf",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:produce",
+      "type": "task.fail"
+    },
+    "outcome": "applied",
+    "seq": 33
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-a55def25fbf32cecf1dc7f3ecc1ab7906cd0121093cd612580e0d8a85dffc0c0",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:produce",
+      "type": "task.retry"
+    },
+    "outcome": "applied",
+    "seq": 34
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-9309c15c63013109d7f767913ffe41f48cf0adf629316bed18ecf74329e5a4ed",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:produce",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 35
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "producer",
+        "role": "producer"
+      },
+      "event_id": "workflow-e59e7c77a7e5bc78d536800d4af41ba149e2ca001573b43e99901d83c52c786c",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:produce",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 36
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-6a4cee7ede20cf05274c9029140c4932065f83aa87ca56ca6c2ff992c0671b8f",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:produce",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 37
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-d4173677224d31c7b077906d91927369f6a0ba8012af96dc6a2d671399c41ae4",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:review",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 38
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-b103d2f7c5673f841141365f87454fa35ea06b89583c41a88a9843e29822e1dc",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:review",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 39
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-06a5288d5dbeb35ed777a5d9d5c3f11c8d372b8411a35466f13940e640c310f9",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:review",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 40
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "Fictional operator",
+        "role": "human"
+      },
+      "data": {
+        "note": "SIMULATED DEMO decision: approved for local draft only."
+      },
+      "event_id": "workflow-a2e02c3e24ee7d44088d30a5d8beb77dfc33b41709d5afbd4a01ca7fa422af38",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:publish",
+      "type": "approval.grant"
+    },
+    "outcome": "applied",
+    "seq": 41
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-bbc95f8fc622c6a9ef18c50769a05598f273e7840397236028206c8a98a9bb54",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:publish",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 42
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "publisher",
+        "role": "publisher"
+      },
+      "event_id": "workflow-bae7bbdbd5ba500b35302acd720c7769298d172e7097592807557e3e36ae3f29",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:publish",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 43
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-40ef9e6f149a2b9c94c8ad3d864d5196ef5b7c1c895c07af60ac160c3b0cc819",
+      "store_id": "garden-thumbnails",
+      "task_id": "garden-01:publish",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 44
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "listing_task_id": "garden-01:publish"
+      },
+      "event_id": "order-ad37780d1158f13c18fc3bbec814ad8cdce200a9dd46486ddb085c127b082efb",
+      "order_id": "sample-order-001",
+      "store_id": "garden-thumbnails",
+      "type": "order.place"
+    },
+    "outcome": "applied",
+    "seq": 45
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "producing"
+      },
+      "event_id": "order-7789eddc6c3d259686010bb99137a9549c0b582eee366bba75c266da479f8b95",
+      "order_id": "sample-order-001",
+      "store_id": "garden-thumbnails",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 46
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "review"
+      },
+      "event_id": "order-9301f53925bbf8c42bfd82892e02b7c7fddada435e157c84e620f62cc79bfb1f",
+      "order_id": "sample-order-001",
+      "store_id": "garden-thumbnails",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 47
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "data": {
+        "state": "ready"
+      },
+      "event_id": "order-54deb92d00103463f16647d148bcf808acbdd6206daae32e4cc0c199d0267329",
+      "order_id": "sample-order-001",
+      "store_id": "garden-thumbnails",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 48
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "fulfilled"
+      },
+      "event_id": "order-80264b3c55f44f883f93e84577cd1255ad1e2375be02fb8af7155f56e23c13f5",
+      "order_id": "sample-order-001",
+      "store_id": "garden-thumbnails",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 49
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "name": "Fern Pixel Workshop",
+        "room": "Game asset room"
+      },
+      "event_id": "fern-game-assets.register",
+      "store_id": "fern-game-assets",
+      "type": "store.register"
+    },
+    "outcome": "applied",
+    "seq": 50
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "kind": "sprite",
+        "title": "Fern Explorer",
+        "workflow_id": "explorer-01"
+      },
+      "event_id": "workflow-ca74cf523fda55a4b4ee34f8dae22e64123983c0cdd3f2a8bebf44864fcaa909",
+      "store_id": "fern-game-assets",
+      "type": "workflow.queue"
+    },
+    "outcome": "applied",
+    "seq": 51
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-363d0c03f91a63ede26cfee8a88c997fcefbe9f711afef1aa5246c69f6c3865c",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:research",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 52
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "researcher",
+        "role": "researcher"
+      },
+      "event_id": "workflow-64c0eb9aca17af5c742fbfbf8e583300fb470909621525380cb39e2ec35cb421",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:research",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 53
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-074c0da4ced0589548e848a9b350fa00c3659e6731b3a8966455919cb897ad31",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:research",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 54
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-64b43f83b363ea125aff0c37074de54292ed0274b7fe579264fda906a4bbd8f3",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:brief",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 55
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "designer",
+        "role": "designer"
+      },
+      "event_id": "workflow-411be73a01b639b598ed83069f53afd688092fbb449ad1047e55c1f3b888e9b6",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:brief",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 56
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-317c6c45351f554736cff368d52dc9debc05d345551edfbf4d6336c1091d19fd",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:brief",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 57
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-16d48061a2ed077567c8f93a2b8dc0c60df5d5299107ffefcefbfad1b2b35fa3",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:produce",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 58
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "producer",
+        "role": "producer"
+      },
+      "event_id": "workflow-5427e7d3db09250e0a94cd776fbba25291ccb51f3c739068ccdcaaef10b12252",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:produce",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 59
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-bc83428a2994025eb1e445e32fde073ca794f21bccc4482362148ef49766e79a",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:produce",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 60
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-abde14e2eadc2a7556f3ed32d2f1ad6827a68e036fdf54ee06c50fb517d5f2c8",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:review",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 61
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-9f0cc77211c2faa9ffad9a86cad4a4658f3b6fe4b405a49b6f974136fabda7fe",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:review",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 62
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-ed275a7a71c174fa9756f2175d161b4cf823402973d38ad78e0e8ca365d5ed22",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:review",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 63
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "Fictional operator",
+        "role": "human"
+      },
+      "data": {
+        "note": "SIMULATED DEMO decision: approved for local draft only."
+      },
+      "event_id": "workflow-ae75c159905d0e5ea98f5db7368caa419cf9a7d1b0f7f5fb65a61d687c93cda5",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:publish",
+      "type": "approval.grant"
+    },
+    "outcome": "applied",
+    "seq": 64
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "event_id": "workflow-6f0b94e91a38fcd19c5950b9fc04c1390382f5aaa8724c7b2b0a508067e61d83",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:publish",
+      "type": "task.start"
+    },
+    "outcome": "applied",
+    "seq": 65
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "publisher",
+        "role": "publisher"
+      },
+      "event_id": "workflow-0877b8c396ac303c1a0cb1d1f7942c627b3358d6039894f9f61912ba12f8d0ae",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:publish",
+      "type": "task.finish"
+    },
+    "outcome": "applied",
+    "seq": 66
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "event_id": "workflow-ed79e61312de138ca1f9ffb5e9d05915a543187610e4466a63875ac920d17970",
+      "store_id": "fern-game-assets",
+      "task_id": "explorer-01:publish",
+      "type": "task.accept"
+    },
+    "outcome": "applied",
+    "seq": 67
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "coordinator",
+        "role": "coordinator"
+      },
+      "data": {
+        "listing_task_id": "explorer-01:publish"
+      },
+      "event_id": "order-370fb313fcbf3076fb7a2c417df328d1db213332b0fcf1430ea2dfaa3b311887",
+      "order_id": "sample-order-001",
+      "store_id": "fern-game-assets",
+      "type": "order.place"
+    },
+    "outcome": "applied",
+    "seq": 68
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "producing"
+      },
+      "event_id": "order-22607428e89c03a2b7e6ff2c9daeb4df3ca7406bcfc355c0910700e1716db2b6",
+      "order_id": "sample-order-001",
+      "store_id": "fern-game-assets",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 69
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "review"
+      },
+      "event_id": "order-3d338e4ada53ce00a59945488a6d9ade8b80421eaf89d402dbbc1c4d5328bad7",
+      "order_id": "sample-order-001",
+      "store_id": "fern-game-assets",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 70
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "reviewer",
+        "role": "reviewer"
+      },
+      "data": {
+        "state": "ready"
+      },
+      "event_id": "order-ed7b0603753b21b4b8fd193f92971c5bbefdd1957d13e778b43dd4405aeac7a5",
+      "order_id": "sample-order-001",
+      "store_id": "fern-game-assets",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 71
+  },
+  {
+    "event": {
+      "actor": {
+        "name": "fulfillment",
+        "role": "fulfillment"
+      },
+      "data": {
+        "state": "fulfilled"
+      },
+      "event_id": "order-d23b7537ffb484c6df07b2d81b0b142e859b358ee7ed3b265a17aa6752ad74c6",
+      "order_id": "sample-order-001",
+      "store_id": "fern-game-assets",
+      "type": "order.advance"
+    },
+    "outcome": "applied",
+    "seq": 72
+  }
+]

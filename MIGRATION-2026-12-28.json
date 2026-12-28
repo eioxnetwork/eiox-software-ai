@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-28",
+  "destination": "eioxnetwork/eiox-software-ai",
+  "source_repository": "eioxnetwork/eiox-ecosystem",
+  "source_commit": "cb9c1648906db949af9d33d09e131af72010e7d6",
+  "source_package": "collections/workflow-code/agent-production-workflows",
+  "num_files": 54,
+  "total_bytes": 246621,
+  "files": [
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/fern-game-assets/explorer-01/research.json",
+      "git_blob_sha": "47d63c897a7c4ce50a28bcf64ee237d44ddbd6ba",
+      "bytes": 591,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/garden-thumbnails/garden-01/brief.json",
+      "git_blob_sha": "587ea83f2c27721a25e252d71a9222ac8d6b4c25",
+      "bytes": 545,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/garden-thumbnails/garden-01/research.json",
+      "git_blob_sha": "f5aa1cb1735dc2b4984d015e6b37afc4d15d4058",
+      "bytes": 595,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/orbit-print/orbit-01/brief.json",
+      "git_blob_sha": "c3c5db47e1d86fa771f354b8f90f2f3c7da7704e",
+      "bytes": 516,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/orbit-print/orbit-01/produce.svg",
+      "git_blob_sha": "16cd6438a9fd94c279d237a04ad7559a4b108a32",
+      "bytes": 919,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/orbit-print/orbit-01/publish.json",
+      "git_blob_sha": "520f90f8571fd3241b6a5789ba6a66d9009e4f8e",
+      "bytes": 838,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/orbit-print/orbit-01/research.json",
+      "git_blob_sha": "942d2e684922e84ec896e746f5eb4d23db00bcc9",
+      "bytes": 584,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/orbit-print/orbit-01/review.json",
+      "git_blob_sha": "2b87f16810ceebe9fa63f7cfe6e188709cb3a222",
+      "bytes": 548,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/artifacts/orbit-print/orders/sample-order-001/fulfillment.json",
+      "git_blob_sha": "f5bb5fdc489a2ad6be175969819879fe490353c0",
+      "bytes": 367,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/dashboard.json",
+      "git_blob_sha": "ca708f1ff2e163d03e47c39b9db80182febb62a9",
+      "bytes": 11810,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/state.json",
+      "git_blob_sha": "1d37a8bb7cfe41623913d923b063c78218f72cc8",
+      "bytes": 22975,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-in-progress/timeline.json",
+      "git_blob_sha": "5df9873a70bb305c54a77be7462b789cb4977511",
+      "bytes": 13768,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/fern-game-assets/explorer-01/brief.json",
+      "git_blob_sha": "c89e72d632075f183a3c21e7989e6ac31209e3a2",
+      "bytes": 540,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/fern-game-assets/explorer-01/produce.svg",
+      "git_blob_sha": "61279a92e036a85604d87d37574f0c9b67ef9c88",
+      "bytes": 1422,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/fern-game-assets/explorer-01/publish.json",
+      "git_blob_sha": "45fa753f917bfe2b6280e81e80bf7eadcdecfbf8",
+      "bytes": 862,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/fern-game-assets/explorer-01/research.json",
+      "git_blob_sha": "47d63c897a7c4ce50a28bcf64ee237d44ddbd6ba",
+      "bytes": 591,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/fern-game-assets/explorer-01/review.json",
+      "git_blob_sha": "2367f4c21e8a599b7ee718bec0bc9a4c43909144",
+      "bytes": 555,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/fern-game-assets/orders/sample-order-001/fulfillment.json",
+      "git_blob_sha": "c7b46f5ed6dc0aca9ade983ac2d58e5eb2793934",
+      "bytes": 380,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/garden-thumbnails/garden-01/brief.json",
+      "git_blob_sha": "587ea83f2c27721a25e252d71a9222ac8d6b4c25",
+      "bytes": 545,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/garden-thumbnails/garden-01/produce.svg",
+      "git_blob_sha": "e6dfdfea2b21243f62903b0dffe895477acb329d",
+      "bytes": 1059,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/garden-thumbnails/garden-01/publish.json",
+      "git_blob_sha": "e6c7832afe3c6e31f3ae4ae916701e1f4014d72a",
+      "bytes": 865,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/garden-thumbnails/garden-01/research.json",
+      "git_blob_sha": "f5aa1cb1735dc2b4984d015e6b37afc4d15d4058",
+      "bytes": 595,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/garden-thumbnails/garden-01/review.json",
+      "git_blob_sha": "cfb2d232ba4d7ec0000a923d848fe0563946bdbb",
+      "bytes": 559,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/garden-thumbnails/orders/sample-order-001/fulfillment.json",
+      "git_blob_sha": "92572804ababcf21306b269feae2eca386db3168",
+      "bytes": 380,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/orbit-print/orbit-01/brief.json",
+      "git_blob_sha": "c3c5db47e1d86fa771f354b8f90f2f3c7da7704e",
+      "bytes": 516,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/orbit-print/orbit-01/produce.svg",
+      "git_blob_sha": "16cd6438a9fd94c279d237a04ad7559a4b108a32",
+      "bytes": 919,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/orbit-print/orbit-01/publish.json",
+      "git_blob_sha": "520f90f8571fd3241b6a5789ba6a66d9009e4f8e",
+      "bytes": 838,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/orbit-print/orbit-01/research.json",
+      "git_blob_sha": "942d2e684922e84ec896e746f5eb4d23db00bcc9",
+      "bytes": 584,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/orbit-print/orbit-01/review.json",
+      "git_blob_sha": "2b87f16810ceebe9fa63f7cfe6e188709cb3a222",
+      "bytes": 548,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/artifacts/orbit-print/orders/sample-order-001/fulfillment.json",
+      "git_blob_sha": "f5bb5fdc489a2ad6be175969819879fe490353c0",
+      "bytes": 367,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/dashboard.json",
+      "git_blob_sha": "6fdbcdb755a2e8066ad19b55eda368c2f319405f",
+      "bytes": 12575,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/state.json",
+      "git_blob_sha": "98fe353d6e97fa27f31d67fde4725e1fca4db01d",
+      "bytes": 38987,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/demo-output/timeline.json",
+      "git_blob_sha": "a889e1730e620c2000ee5076795527bf5e846034",
+      "bytes": 26946,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/fixtures/demo.json",
+      "git_blob_sha": "c8d4a646da901714ca0b185c4b4dcbaa0267925f",
+      "bytes": 21464,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/README.md",
+      "git_blob_sha": "aa9a5cc1b654e0b80c270d3cb6237b0f342ee5c3",
+      "bytes": 7735,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/replay.py",
+      "git_blob_sha": "59d6469a5033565efd6a7551880e92560d9a4959",
+      "bytes": 21431,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/tests/test_replay.py",
+      "git_blob_sha": "27f014cd710bc761a60125467ff767f97c8e1b43",
+      "bytes": 10071,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/verification.json",
+      "git_blob_sha": "9e36e1b39494f414c555b0919f74c02d9bf4b65e",
+      "bytes": 4567,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/code/workflows.py",
+      "git_blob_sha": "16a269d4d7d564d8f3a3ac31e4818a83f34cca0b",
+      "bytes": 3997,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/collection.json",
+      "git_blob_sha": "a65ce980991c51d2fc8630d4e3f65401d9417e49",
+      "bytes": 3900,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/dashboard-pattern.json",
+      "git_blob_sha": "e9351f46c8e597b39526f229146812c473de373f",
+      "bytes": 1329,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/patterns.json",
+      "git_blob_sha": "ddb30e0717d2b93c8d2d486d4f99afbbd33988e2",
+      "bytes": 4232,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/prompt-templates/01-research-brief.md",
+      "git_blob_sha": "5deb56af4eb3baed27a24f14f8a0150e65f78785",
+      "bytes": 1010,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/prompt-templates/02-coordinator.md",
+      "git_blob_sha": "207f098a2f6653c4d8333f9903931754079e92f0",
+      "bytes": 976,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/prompt-templates/03-product-design.md",
+      "git_blob_sha": "353362fc844f0a4156d911474370a2e40b550c6d",
+      "bytes": 796,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/prompt-templates/04-listing-and-order.md",
+      "git_blob_sha": "f3fddb58529b93bcc683d0d9fec627159f73efe1",
+      "bytes": 932,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/prompt-templates/05-thumbnail-delivery.md",
+      "git_blob_sha": "cca30383ea742f2ef195bf62a7a7423a89c7d080",
+      "bytes": 704,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/prompt-templates/06-asset-pack.md",
+      "git_blob_sha": "52e69782b7a9c7775e94fafeda9d46f6d7bd5dcb",
+      "bytes": 679,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/README.md",
+      "git_blob_sha": "6115db302359193241e6856d670e4acadd07edbe",
+      "bytes": 4336,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/RIGHTS.md",
+      "git_blob_sha": "051742a3b9787cb0668028eb4d88f9735ab5d344",
+      "bytes": 748,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/SHA256SUMS.txt",
+      "git_blob_sha": "128da1c9b919780e20e4415a85f0b1dd099b24ad",
+      "bytes": 6763,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/SOURCE.json",
+      "git_blob_sha": "73aee694ed2a7131b379efb91661aed44211927e",
+      "bytes": 2509,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/workflow.mmd",
+      "git_blob_sha": "47258d559684495ea647d5a4b68e5f6e04a527be",
+      "bytes": 357,
+      "mode": "100644"
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/workflows.json",
+      "git_blob_sha": "e7968981f30b5f7409f7b1c14518f678ceac4d08",
+      "bytes": 3396,
+      "mode": "100644"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "collections/workflow-code/agent-production-workflows/reference-frames/015s-station-overview.jpg",
+      "reason": "Reference creator frames retained in original private archive; not copied."
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/reference-frames/029s-coordinator.jpg",
+      "reason": "Reference creator frames retained in original private archive; not copied."
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/reference-frames/049s-store-factory.jpg",
+      "reason": "Reference creator frames retained in original private archive; not copied."
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/reference-frames/096s-thumbnail-service.jpg",
+      "reason": "Reference creator frames retained in original private archive; not copied."
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/reference-frames/122s-production-rooms.jpg",
+      "reason": "Reference creator frames retained in original private archive; not copied."
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/reference-frames/158s-research-lab.jpg",
+      "reason": "Reference creator frames retained in original private archive; not copied."
+    },
+    {
+      "path": "collections/workflow-code/agent-production-workflows/reference-frames/extraction.json",
+      "reason": "Reference creator frames retained in original private archive; not copied."
+    }
+  ],
+  "candidate_sources_not_copied": [
+    "components/harness-engineering",
+    "components/llm-wiki",
+    "components/busabase",
+    "shared-services",
+    "components/duodesk",
+    "collections/workflow-code",
+    "collections/bookmarks/assets/github-autogen-model-context-handoff"
+  ],
+  "scope": "Verified byte-identical blob copies; original source archive and all its history remain intact. Source runtime benchmarks are historical, not fresh integration tests."
+}

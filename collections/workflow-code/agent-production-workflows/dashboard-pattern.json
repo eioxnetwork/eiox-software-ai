@@ -1,0 +1,54 @@
+{
+  "kind": "reference-ui-schema",
+  "fields": {
+    "agent_profile": [
+      "agent_id",
+      "role",
+      "room",
+      "home_function",
+      "current_assignment",
+      "status"
+    ],
+    "workstream": [
+      "id",
+      "type",
+      "status",
+      "queue_depth",
+      "completed_count",
+      "artifact_ids"
+    ],
+    "task": [
+      "id",
+      "worker",
+      "dependencies",
+      "state",
+      "attempt",
+      "artifact_paths"
+    ],
+    "order": [
+      "store_id",
+      "order_id",
+      "listing_id",
+      "state",
+      "delivery_artifact"
+    ]
+  },
+  "use": "Portable interface/data reference; not tied to any ecosystem site.",
+  "controls": [
+    {
+      "label": "HOLD",
+      "source": "visible at49s",
+      "source_behavior": "not demonstrated",
+      "study_interpretation": "pause workstream",
+      "replay_implementation": "not implemented; reference interpretation only"
+    },
+    {
+      "label": "BOOST",
+      "source": "visible at49s",
+      "source_behavior": "not demonstrated",
+      "study_interpretation": "increase priority, not unlimited retries",
+      "replay_implementation": "not implemented; reference interpretation only"
+    }
+  ],
+  "metrics_rule": "Use actual fixture/task counters. Source sales figures are unverified and must not become fabricated operational data."
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "original_design_brief",
+  "concept": "An original four-frame geometric explorer sprite",
+  "constraints": [
+    "Original shapes drawn in this package",
+    "No third-party marks or copied compositions"
+  ],
+  "kind": "sprite",
+  "notice": "Independent illustrative reconstruction; fictional data; no autonomous LLM or verified creator internals.",
+  "practical_use": "Provide a reusable handoff from research to production",
+  "store_id": "fern-game-assets",
+  "title": "Fern Explorer",
+  "workflow_id": "explorer-01"
+}

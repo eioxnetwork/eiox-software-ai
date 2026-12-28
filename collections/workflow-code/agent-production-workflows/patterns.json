@@ -1,0 +1,114 @@
+[
+  {
+    "id": "coordinator-specialists",
+    "asset_type": "orchestration pattern",
+    "use": "Assign and inspect work across specialist roles",
+    "anchors": [
+      {
+        "modality": "video-frame",
+        "second": 29
+      },
+      {
+        "modality": "transcript",
+        "start": 18.38,
+        "end": 36.6
+      }
+    ],
+    "observed": "Agent profile exposes role, assigned room, home function and current assignment. Narration describes a central coordinator overseeing specialist work.",
+    "reconstruction": "Coordinator routes typed tasks to workers; dependency and retry rules are explicit local-study choices.",
+    "not_established": "Actual Hermes/GPT backend, scheduling algorithm and production reliability."
+  },
+  {
+    "id": "spatial-workspaces",
+    "asset_type": "navigation and dashboard pattern",
+    "use": "Navigate many workers and business processes without losing overall state",
+    "anchors": [
+      {
+        "modality": "video-frame",
+        "second": 15
+      },
+      {
+        "modality": "video-frame",
+        "second": 158
+      }
+    ],
+    "observed": "Station overview, room zones, sidebar and minimap; research area is visually separate.",
+    "reconstruction": "Room/workstream tags and compact snapshot preserve grouping without requiring a 3D world.",
+    "not_established": "Navigation controls and synchronization internals."
+  },
+  {
+    "id": "production-pipeline",
+    "asset_type": "commerce workflow",
+    "use": "Turn an approved original design brief into a reviewable listing and fulfillment record",
+    "anchors": [
+      {
+        "modality": "video-frame",
+        "second": 49
+      },
+      {
+        "modality": "transcript",
+        "start": 43.6,
+        "end": 74.14
+      }
+    ],
+    "observed": "Shop cards and a staged production panel; narration mentions designs placed on print-on-demand templates.",
+    "reconstruction": "Research brief, original design, listing draft, review and fictional order fulfillment.",
+    "not_established": "Live Etsy credentials, marketplace API calls, supplier integration and claimed revenue."
+  },
+  {
+    "id": "hold-boost-controls",
+    "asset_type": "dashboard interaction reference",
+    "use": "Expose workstream control next to status and metrics",
+    "anchors": [
+      {
+        "modality": "video-frame",
+        "second": 49
+      }
+    ],
+    "observed": "HOLD and BOOST buttons are visible.",
+    "reconstruction": "Pause and priority commands can be modeled explicitly; their exact source behavior is unknown.",
+    "not_established": "The video frame does not demonstrate either button action."
+  },
+  {
+    "id": "service-factory",
+    "asset_type": "creative production workflow",
+    "use": "Track thumbnail and game-asset work from brief to packaged deliverable",
+    "anchors": [
+      {
+        "modality": "video-frame",
+        "second": 96
+      },
+      {
+        "modality": "video-frame",
+        "second": 122
+      },
+      {
+        "modality": "transcript",
+        "start": 87.3,
+        "end": 129.46
+      }
+    ],
+    "observed": "Thumbnail workflow panel and image gallery; separate asset-pack gallery with output cards. Narration names thumbnails, game assets, affiliate/blog, software and music work.",
+    "reconstruction": "Runnable thumbnail and sprite production studies plus separate reusable workflow recipes for the other lanes.",
+    "not_established": "Generator prompts, actual paid sales, automated marketplace fulfillment or audio generation engine."
+  },
+  {
+    "id": "research-handoff",
+    "asset_type": "research to production workflow",
+    "use": "Convert evidence of demand into a scoped original product brief",
+    "anchors": [
+      {
+        "modality": "transcript",
+        "start": 130.04,
+        "end": 176.6
+      },
+      {
+        "modality": "video-frame",
+        "second": 158
+      }
+    ],
+    "observed": "Narration routes product research from a research lab to production teams.",
+    "reconstruction": "Record demand evidence and constraints, then create an original brief rather than copying another seller artwork.",
+    "not_established": "Research-agent tools, datasets, scoring formula or independent market validation."
+  }
+]
